@@ -81,7 +81,7 @@ import {
 } from "../instructions";
 
 export const TAREAS_ESCOLARES_PROGRAM_ADDRESS =
-  "11111111111111111111111111111111" as Address<"11111111111111111111111111111111">;
+  "6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz" as Address<"6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz">;
 
 export enum TareasEscolaresAccount {
   Alumno,
@@ -242,7 +242,7 @@ export function identifyTareasEscolaresInstruction(
 }
 
 export type ParsedTareasEscolaresInstruction<
-  TProgram extends string = "11111111111111111111111111111111",
+  TProgram extends string = "6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz",
 > =
   | ({
       instructionType: TareasEscolaresInstruction.CrearGrupo;

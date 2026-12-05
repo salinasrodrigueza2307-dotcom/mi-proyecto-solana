@@ -4,7 +4,7 @@
 
 use anchor_lang::prelude::*;
 
-declare_id!("11111111111111111111111111111111");
+declare_id!("6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz");
 
 const MAX_NOMBRE: usize = 32;
 const MAX_DESCRIPCION: usize = 200;
