@@ -8,8 +8,8 @@ Proyecto final del **Solana Engineering Track: Advanced (WayLearn)**.
 | **Nombre para el certificado** | `DENISE ADILENI SALINAS RODRIGUEZ` |
 | **Correo de registro** | `salinasrodrigueza2307@gmail.com` |
 | **Red** | Devnet |
-| **Program ID** | `PEGA_AQUÍ_TU_PROGRAM_ID` |
-| **Transacción verificable** | `https://explorer.solana.com/tx/PEGA_AQUÍ_LA_FIRMA?cluster=devnet` |
+| **Program ID** | `6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz` |
+| **Transacción verificable** | `https://explorer.solana.com/tx/3mzM27qj6WPEDsDTQJM9TyZtAemVqBUkWRsQ1FNLV1HPcAL5D7a6ex4qhMYUTKKjBeEvSzZzfdS3DHQFTXH5CLbv?cluster=devnet` |
 
 ---
 
@@ -130,21 +130,27 @@ Cada operación confirmada muestra su firma con un enlace a `explorer.solana.com
 
 ## 8. Evidencias
 
-> Reemplaza con tus capturas y firmas reales.
+**Program ID (Devnet):** [`6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz`](https://explorer.solana.com/address/6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz?cluster=devnet)
 
-| Operación | Firma (Devnet) |
-|---|---|
-| crear_grupo | `...` |
-| agregar_alumno | `...` |
-| crear_tarea | `...` |
-| calificar_tarea | `...` |
-| eliminar_tarea | `...` |
-| Rechazo: eliminar tarea pendiente | captura del mensaje |
+**Transacción verificable (crear_grupo "402-Ti"):**
+[`3mzM27qj6WPEDsDTQJM9TyZtAemVqBUkWRsQ1FNLV1HPcAL5D7a6ex4qhMYUTKKjBeEvSzZzfdS3DHQFTXH5CLbv`](https://explorer.solana.com/tx/3mzM27qj6WPEDsDTQJM9TyZtAemVqBUkWRsQ1FNLV1HPcAL5D7a6ex4qhMYUTKKjBeEvSzZzfdS3DHQFTXH5CLbv?cluster=devnet)
+
+**Flujo probado desde el frontend** (visible en el
+[historial del programa](https://explorer.solana.com/address/6UdSzEBBgDW22CabGJPEYtofXQ4iYHESdzsgpkgrqwaz?cluster=devnet)):
+
+| # | Operación | Resultado |
+|---|---|---|
+| 1 | crear_grupo `402-Ti` | ✅ Confirmada |
+| 2 | agregar_alumno `Ana Lopez` | ✅ Confirmada |
+| 3 | crear_tarea `Práctica Spinner` | ✅ Confirmada |
+| 4 | calificar_tarea con 95 | ✅ Confirmada |
+| 5 | eliminar_tarea sin calificar (`Práctica 2`) | ❌ Rechazada por el programa (`TareaNoCalificada`) |
+
+### Capturas
 
 ![Pantalla principal](images/app.png)
 ![Operación confirmada](images/confirmacion.png)
 ![Regla rechazada](images/rechazo.png)
-![Tests en Playground](images/tests-playground.png)
 
 ## 9. Tecnologías
 
